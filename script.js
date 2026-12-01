@@ -131,3 +131,6 @@ function showMatch(rows) {
   const same = rows.every((row) => row.type === "same");
   $("match").hidden = !(same && rows.length > 0);
 }
+$("changes-only").addEventListener("change", (event) => {
+  $("result").classList.toggle("changes-only", event.target.checked);
+});

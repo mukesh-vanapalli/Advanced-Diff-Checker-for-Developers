@@ -45,3 +45,6 @@ body.dark {
   background: var(--added);
   padding: 10px;
 }
+#result.changes-only .row.same {
+  display: none;
+}
