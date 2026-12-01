@@ -1,4 +1,4 @@
-# Diff Checker, build 11
+# Diff Checker, build 12
 
 Unzip, then open index.html in a browser.
 
@@ -15,3 +15,4 @@ Unzip, then open index.html in a browser.
 - Build 09: Dark mode. Button to switch between light and dark colours.
 - Build 10: Live compare. Option to update the result while you type.
 - Build 11: Input counters. Shows line and character counts under each box.
+- Build 12: Match message. Says clearly when the two texts match.

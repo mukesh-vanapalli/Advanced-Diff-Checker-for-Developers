@@ -69,6 +69,7 @@ function compare() {
   const rows = diffLines(splitLines($("original").value), splitLines($("changed").value));
   $("result").replaceChildren(...rows.map(makeRow));
   showSummary(rows);
+  showMatch(rows);
 }
 
 $("compare").addEventListener("click", compare);
@@ -126,3 +127,7 @@ $("live").addEventListener("change", liveCompare);
     $(id + "-count").textContent = `${splitLines(value).length} lines, ${value.length} characters`;
   });
 });
+function showMatch(rows) {
+  const same = rows.every((row) => row.type === "same");
+  $("match").hidden = !(same && rows.length > 0);
+}
