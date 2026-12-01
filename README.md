@@ -1,4 +1,6 @@
-# Diff Checker, build 12
+# Diff Checker, build 13
+
+A simple browser tool to compare two versions of text or code.
 
 Unzip, then open index.html in a browser.
 
@@ -16,3 +18,8 @@ Unzip, then open index.html in a browser.
 - Build 10: Live compare. Option to update the result while you type.
 - Build 11: Input counters. Shows line and character counts under each box.
 - Build 12: Match message. Says clearly when the two texts match.
+- Build 13: Changes only. Option to hide lines that did not change.
+
+## License
+
+Released under the [MIT License](LICENSE).
